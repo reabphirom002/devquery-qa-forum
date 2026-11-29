@@ -1,0 +1,80 @@
+/* --- NEW AUTHENTICATION UI (x50 BETTER) --- */
+body.auth-body {
+    font-family: 'Poppins', 'Khmer OS Siemreap', sans-serif;
+}
+
+.auth-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.auth-brand-panel {
+    width: 50%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1522204523234-8729aa6e3d5f?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem;
+}
+
+.auth-brand-panel h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.auth-brand-panel p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.auth-form-container {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: #f8f9fa;
+}
+
+.auth-form-wrapper {
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-form-panel .input-group-text {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    color: #6c757d;
+}
+
+.auth-form-panel .form-control {
+    padding: 0.9rem 1rem;
+}
+
+.btn-auth {
+    padding: 0.9rem 1.5rem;
+    font-weight: 600;
+}
+
+.lang-switcher-auth {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.lang-switcher-auth a {
+    color: #6c757d;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .auth-brand-panel {
+        display: none;
+    }
+    .auth-form-container {
+        width: 100%;
+    }
+}
